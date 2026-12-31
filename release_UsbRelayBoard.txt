@@ -1,0 +1,9 @@
+UsbRelayBoard
+-------------
+
+1.0.0-dev
+
+1.0.0 (not released yet)
+
+- First release: control of the USB HID relay boards with 1 to 8 relays,
+  in 32 and 64 bits.
