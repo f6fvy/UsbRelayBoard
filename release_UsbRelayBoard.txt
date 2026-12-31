@@ -1,9 +1,12 @@
 UsbRelayBoard
 -------------
 
-1.0.0-dev
+1.0.0 (Dec 31st, 2026)
 
-1.0.0 (not released yet)
+Requires Windows 7 SP1 or later. See README.md for the documentation.
 
 - First release: control of the USB HID relay boards with 1 to 8 relays,
   in 32 and 64 bits.
+
+- The 32-bit version was tried with a real board with 8 relays. The 64-bit
+  version was only tested with simulated boards.

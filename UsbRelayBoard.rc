@@ -14,12 +14,12 @@ BEGIN
         BLOCK "040904b0"
         BEGIN
             VALUE "FileDescription", "Control of USB HID relay boards"
-            VALUE "FileVersion", "1.0.0-dev"
+            VALUE "FileVersion", "1.0.0"
             VALUE "InternalName", "UsbRelayBoard"
             VALUE "LegalCopyright", "Copyright (c) 2026 Laurent Haas - F6FVY - MIT License"
             VALUE "OriginalFilename", "UsbRelayBoard.dll"
             VALUE "ProductName", "UsbRelayBoard"
-            VALUE "ProductVersion", "1.0.0-dev"
+            VALUE "ProductVersion", "1.0.0"
         END
     END
     BLOCK "VarFileInfo"
