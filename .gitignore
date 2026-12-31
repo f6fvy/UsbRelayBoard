@@ -1,0 +1,13 @@
+# Build output
+Debug/
+Release/
+.vs/
+*.user
+*.aps
+__pycache__/
+
+# Backup files
+*.bak
+
+# Release zips
+dist/
